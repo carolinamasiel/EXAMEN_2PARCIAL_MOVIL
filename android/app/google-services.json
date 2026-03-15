@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "115885891434",
+    "project_id": "concesionaria-app-c5b4a",
+    "storage_bucket": "concesionaria-app-c5b4a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:115885891434:android:13db3923895d78eb158f13",
+        "android_client_info": {
+          "package_name": "com.example.concesionaria_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQTmJKJlQA7xdjCXs9Tls0t1k8hdBICJo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
